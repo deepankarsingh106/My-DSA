@@ -436,6 +436,7 @@ It is Journey!!!
 | [0242-valid-anagram](https://github.com/deepankarsingh106/My-DSA/tree/master/0242-valid-anagram) |
 | [0282-expression-add-operators](https://github.com/deepankarsingh106/My-DSA/tree/master/0282-expression-add-operators) |
 | [0316-remove-duplicate-letters](https://github.com/deepankarsingh106/My-DSA/tree/master/0316-remove-duplicate-letters) |
+| [0394-decode-string](https://github.com/deepankarsingh106/My-DSA/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/deepankarsingh106/My-DSA/tree/master/0402-remove-k-digits) |
 | [0433-minimum-genetic-mutation](https://github.com/deepankarsingh106/My-DSA/tree/master/0433-minimum-genetic-mutation) |
 | [0451-sort-characters-by-frequency](https://github.com/deepankarsingh106/My-DSA/tree/master/0451-sort-characters-by-frequency) |
@@ -562,6 +563,7 @@ It is Journey!!!
 | [0225-implement-stack-using-queues](https://github.com/deepankarsingh106/My-DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/deepankarsingh106/My-DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0316-remove-duplicate-letters](https://github.com/deepankarsingh106/My-DSA/tree/master/0316-remove-duplicate-letters) |
+| [0394-decode-string](https://github.com/deepankarsingh106/My-DSA/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/deepankarsingh106/My-DSA/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/deepankarsingh106/My-DSA/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/deepankarsingh106/My-DSA/tree/master/0682-baseball-game) |
@@ -880,6 +882,7 @@ It is Journey!!!
 ## Recursion
 |  |
 | ------- |
+| [0394-decode-string](https://github.com/deepankarsingh106/My-DSA/tree/master/0394-decode-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/deepankarsingh106/My-DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Geometry
 |  |
