@@ -11,14 +11,20 @@ public:
         for(int i= 0;i<n;i++){
             int x = g[i];
             mp[x].push_back(i);
-
-            if(mp[x].size() == x){
-                ans.push_back({});
-                swap(mp[x],ans.back());
-            }
         }
 
-        
+        for(auto element:mp){
+            int x = element.first;
+            vector<int>temp;
+            for(auto j:element.second){
+                temp.push_back(j);
+                if(x == temp.size()){
+                    ans.push_back(temp);
+                    temp.clear();
+                }
+            }
+            
+        }
         return ans;
     }   
 };
