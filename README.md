@@ -640,6 +640,7 @@ It is Journey!!!
 | [0062-unique-paths](https://github.com/deepankarsingh106/My-DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/deepankarsingh106/My-DSA/tree/master/0070-climbing-stairs) |
 | [0282-expression-add-operators](https://github.com/deepankarsingh106/My-DSA/tree/master/0282-expression-add-operators) |
+| [0319-bulb-switcher](https://github.com/deepankarsingh106/My-DSA/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/deepankarsingh106/My-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/deepankarsingh106/My-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/deepankarsingh106/My-DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -959,4 +960,8 @@ It is Journey!!!
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/deepankarsingh106/My-DSA/tree/master/1859-sorting-the-sentence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/deepankarsingh106/My-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
