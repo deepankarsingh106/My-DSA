@@ -489,6 +489,7 @@ It is Journey!!!
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/deepankarsingh106/My-DSA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/deepankarsingh106/My-DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/deepankarsingh106/My-DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/deepankarsingh106/My-DSA/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/deepankarsingh106/My-DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -673,6 +674,7 @@ It is Journey!!!
 | [3875-construct-uniform-parity-array-i](https://github.com/deepankarsingh106/My-DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/deepankarsingh106/My-DSA/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/deepankarsingh106/My-DSA/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/deepankarsingh106/My-DSA/tree/master/3894-traffic-signal-color) |
 ## Graph Theory
 |  |
 | ------- |
@@ -754,6 +756,7 @@ It is Journey!!!
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/deepankarsingh106/My-DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/deepankarsingh106/My-DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/deepankarsingh106/My-DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/deepankarsingh106/My-DSA/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/deepankarsingh106/My-DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Merge Sort
 |  |
