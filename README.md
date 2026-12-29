@@ -165,6 +165,7 @@ It is Journey!!!
 | [0037-sudoku-solver](https://github.com/deepankarsingh106/My-DSA/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/deepankarsingh106/My-DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/deepankarsingh106/My-DSA/tree/master/0049-group-anagrams) |
+| [0055-jump-game](https://github.com/deepankarsingh106/My-DSA/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/deepankarsingh106/My-DSA/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/deepankarsingh106/My-DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/deepankarsingh106/My-DSA/tree/master/0064-minimum-path-sum) |
@@ -537,6 +538,7 @@ It is Journey!!!
 | [0022-generate-parentheses](https://github.com/deepankarsingh106/My-DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/deepankarsingh106/My-DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/deepankarsingh106/My-DSA/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/deepankarsingh106/My-DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/deepankarsingh106/My-DSA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/deepankarsingh106/My-DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/deepankarsingh106/My-DSA/tree/master/0064-minimum-path-sum) |
@@ -598,6 +600,7 @@ It is Journey!!!
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/deepankarsingh106/My-DSA/tree/master/0055-jump-game) |
 | [0316-remove-duplicate-letters](https://github.com/deepankarsingh106/My-DSA/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/deepankarsingh106/My-DSA/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/deepankarsingh106/My-DSA/tree/master/0455-assign-cookies) |
